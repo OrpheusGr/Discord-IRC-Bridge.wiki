@@ -1,6 +1,6 @@
-* In Discord Developer board, navigate to the App you have created
+* In [Discord Developer Board](https://discord.com/developers/applications), navigate to the App you have created
 
-* Click on 'Bot' in the left sidebar
+* Click on 'Bot' in the left sidebar.
 
 * Depending on if you've opened this page before or not, the key may or may not be visible.
 
