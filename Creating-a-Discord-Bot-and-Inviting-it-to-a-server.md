@@ -1,4 +1,4 @@
-# Go on [Discord Developer Board](https://discord.com/developers/applications) (maybe needless to say but you will need a Discord account)
+* Go on [Discord Developer Board](https://discord.com/developers/applications) (maybe needless to say but you will need a Discord account)
 
 * In the page that opens click "New Application"
 
