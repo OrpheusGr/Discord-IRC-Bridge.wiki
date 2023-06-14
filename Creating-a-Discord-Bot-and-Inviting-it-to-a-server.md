@@ -8,7 +8,7 @@
 
 ![firefox_7b7BOmWhqL](https://github.com/OrpheusGr/DiscIRC-Relay/assets/40646079/86dc8aa8-3279-4c63-b1e9-9f42aec7bd62)
 
-* Copy the application ID, you will need this to invite the bot you just created to a Discord server that you have permission too
+* Copy the application ID, you will need this to invite the bot you just created to a Discord server that you have permission to.
 
 ![firefox_6k0t3S8uGB](https://github.com/OrpheusGr/DiscIRC-Relay/assets/40646079/079cfb95-e40f-48bf-8990-df59c17764ff)
 
