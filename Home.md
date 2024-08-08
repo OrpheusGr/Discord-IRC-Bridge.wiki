@@ -1,4 +1,4 @@
-Welcome to the DiscIRC-Relay wiki!
+Welcome to the Discord-IRC-Bridge wiki!
 
 Before doing anything with the bot you should install these following Python Libraries!
 
